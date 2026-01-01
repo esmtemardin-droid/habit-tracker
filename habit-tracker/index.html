@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>هبیت ترکر سینماتیک</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="bg-layer"></div>
+
+  <div class="container fade-in">
+
+    <header class="header">
+      <div>
+        <h1 class="title">هبیت ترکر سینماتیک</h1>
+        <p id="today" class="date"></p>
+        <p id="motivation" class="motivation"></p>
+      </div>
+      <div class="header-right">
+        <button id="themeToggle" class="theme-btn">🌙</button>
+        <div class="level-box">
+          <span id="levelLabel">Level 1</span>
+          <span id="xpLabel">0 XP</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="add-box slide-up">
+      <input id="taskInput" placeholder="تسک جدید...">
+      <button onclick="addTask()">افزودن</button>
+    </section>
+
+    <section class="main-grid">
+      <div>
+        <ul id="taskList" class="task-list"></ul>
+      </div>
+      <div class="side-panel">
+        <section class="stats-box fade-in">
+          <h3>نمودار پیشرفت ۷ روز اخیر</h3>
+          <canvas id="progressChart"></canvas>
+        </section>
+
+        <section class="calendar-box fade-in">
+          <h3>تقویم ماهانه شمسی</h3>
+          <div id="calendarHeader" class="calendar-header">
+            <button onclick="changeMonth(-1)">◀</button>
+            <span id="calendarTitle"></span>
+            <button onclick="changeMonth(1)">▶</button>
+          </div>
+          <div id="calendarGrid" class="calendar-grid"></div>
+        </section>
+      </div>
+    </section>
+
+  </div>
+
+  <audio id="tickSound">
+    <source src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAIlYAAESsAAACABAAZGF0YQAAAAA=" type="audio/wav">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
